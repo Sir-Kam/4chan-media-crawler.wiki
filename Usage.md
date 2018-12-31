@@ -18,11 +18,22 @@ This will 'populate' the array `boards.list` with links of all thread links foun
 This starts the processing of all links within the list, storing all results in `results` under their respective media type.
 ### Parameters:
 `logging: boolean = false`
+Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
 
 
 
 ## Processing A Single Thread
 
 ### `boards.crawl.single(...);`
+
+This will only process a single link, one in which the user provides directly.
+
+### Parameters:
+`url: string`
+Url of the thread to process.
+`callback: function = null`
+Function callback after the processing has completed, default is null.
+`logging: string = false`
+Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
 
 # End
