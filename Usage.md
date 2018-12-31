@@ -42,4 +42,17 @@ Function callback after the processing has completed, default is null.
 
 Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
 
-# End
+# Return Results
+
+## After Execution
+The process will automatically return the results objects containing the arrays of links, unless a user-defined callback has been passed; Then, in such case the user will have to do that how they wish:
+
+`console.log(results);`
+
+Prints object to console
+
+Otherwise the user can only print/store/process a single list of a certain media type:
+
+`console.log(results['pic' ]); /* Only 'png' &'jpg' links */
+ console.log(results['gif' ]); /* Only 'gif' links */
+ console.log(results['webm']); /* Only 'webm' links */`
