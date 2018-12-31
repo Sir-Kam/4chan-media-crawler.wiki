@@ -34,15 +34,10 @@ This will only process a single link, one in which the user provides directly.
 ### Parameters:
 ```javascript
 // Url of the thread to process.
-
 url: string
-
 // Function callback after the processing has completed, default is null.
-
 callback: function = null
-
 // Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
-
 `logging: string = false`
 ```
 
