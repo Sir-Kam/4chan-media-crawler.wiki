@@ -2,7 +2,7 @@
 
 
 # To Start:
-To use this script, in it's current state, you must be on the board you wish to process and inject /execute the code.
+To use this script, in it's current state, you must be on the board you wish to process and inject/execute the code.
 
 
 # To Execute:
@@ -46,7 +46,7 @@ logging: String = false
 ## After Execution
 The process will automatically return the results objects containing the arrays of links, unless a user-defined callback has been passed; Then, in such case the user will have to do that how they wish:
 
-`console.log(results);`
+`console.log( results );`
 
 Prints object to console
 
@@ -54,9 +54,12 @@ Otherwise the user can only print/store/process a single list of a certain media
 
 ```typescript
 // 'png' &'jpg' links
-console.log( results['pic' ] );
+console.log( results[ 'pic' ] );
 // 'gif' links
-console.log( results['gif' ] );
+console.log( results[ 'gif' ] );
 // 'webm' links
-console.log( results['webm'] );
+console.log( results[ 'webm' ] );
 ```
+
+# End
+Andddd you're done, congrats.
