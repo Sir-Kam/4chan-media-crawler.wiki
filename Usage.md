@@ -17,7 +17,7 @@ This will 'populate' the array `boards.list` with links of all thread links foun
 
 This starts the processing of all links within the list, storing all results in `results` under their respective media type.
 ### Parameters:
-```
+```javascript
 // Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
 logging: boolean = false
 ```
@@ -32,12 +32,17 @@ logging: boolean = false
 This will only process a single link, one in which the user provides directly.
 
 ### Parameters:
-```
+```javascript
 // Url of the thread to process.
+
 url: string
+
 // Function callback after the processing has completed, default is null.
+
 callback: function = null
+
 // Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
+
 `logging: string = false`
 ```
 
