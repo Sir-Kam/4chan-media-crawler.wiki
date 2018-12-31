@@ -18,6 +18,7 @@ This will 'populate' the array `boards.list` with links of all thread links foun
 This starts the processing of all links within the list, storing all results in `results` under their respective media type.
 ### Parameters:
 `logging: boolean = false`
+
 Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
 
 ***
