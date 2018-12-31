@@ -53,9 +53,8 @@ Prints object to console
 Otherwise the user can only print/store/process a single list of a certain media type:
 
 ```typescript
-results =
+const results =
 {
-    lastCount: 0,
     pic:  [ ],
     gif:  [ ],
     webm: [ ]
