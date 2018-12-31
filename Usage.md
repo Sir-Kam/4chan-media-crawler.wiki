@@ -19,7 +19,7 @@ This starts the processing of all links within the list, storing all results in 
 ### Parameters:
 ```typescript
 // Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
-logging: boolean = false
+logging: Boolean = false
 ```
 
 
@@ -34,11 +34,11 @@ This will only process a single link, one in which the user provides directly.
 ### Parameters:
 ```typescript
 // Url of the thread to process.
-url: [string]
+url: String
 // Function callback after the processing has completed, default is null.
-callback: [function] = null
+callback: Function = null
 // Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
-logging: [string] = false
+logging: String = false
 ```
 
 # Return Results
