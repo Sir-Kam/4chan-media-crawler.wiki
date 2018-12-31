@@ -55,9 +55,9 @@ Otherwise the user can only print/store/process a single list of a certain media
 ```typescript
 const results =
 {
-    pic:  [ ],
-    gif:  [ ],
-    webm: [ ]
+    'pic':  [ ],
+    'gif':  [ ],
+    'webm': [ ]
 }
 
 // 'png' &'jpg' links
