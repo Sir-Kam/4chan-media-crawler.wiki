@@ -20,7 +20,7 @@ This starts the processing of all links within the list, storing all results in 
 `logging: boolean = false`
 Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
 
-
+***
 
 ## Processing A Single Thread
 
