@@ -54,5 +54,7 @@ Prints object to console
 Otherwise the user can only print/store/process a single list of a certain media type:
 
 `console.log(results['pic' ]); /* Only 'png' &'jpg' links */
+
  console.log(results['gif' ]); /* Only 'gif' links */
+
  console.log(results['webm']); /* Only 'webm' links */`
