@@ -30,10 +30,15 @@ This will only process a single link, one in which the user provides directly.
 
 ### Parameters:
 `url: string`
+
 Url of the thread to process.
+
 `callback: function = null`
+
 Function callback after the processing has completed, default is null.
+
 `logging: string = false`
+
 Indicates whether the user wants logging of the crawlers actions/progress, default is `false`.
 
 # End
