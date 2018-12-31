@@ -54,9 +54,9 @@ Otherwise the user can only print/store/process a single list of a certain media
 
 ```typescript
 // 'png' &'jpg' links
-console.log(results['pic' ]);
+console.log( results['pic' ] );
 // 'gif' links
-console.log(results['gif' ]);
+console.log( results['gif' ] );
 // 'webm' links
-console.log(results['webm']);
+console.log( results['webm'] );
 ```
