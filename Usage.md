@@ -9,7 +9,7 @@ To use this script, in it's current state, you must be on the board you wish to 
 
 ##  Processing All Threads:
 
-###   `boards.populate();`
+###   ```boards.populate();```
 
 This will 'populate' the array `boards.list` with links of all thread links found on the page. This array's items can be freely added to and removed at any time- when a link is processed it is removed from the list.
 
